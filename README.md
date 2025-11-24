@@ -1,2 +1,3 @@
 # Demo-khan
-Tish my first git repositry
+This my first git repositry
+Auther-shiffu
