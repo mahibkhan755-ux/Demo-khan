@@ -1,4 +1,6 @@
 # Demo-khan
 This my first git repositry
 <br>
-Auther-shiffu
+(mahib-khan) next to big logo and real
+
+
